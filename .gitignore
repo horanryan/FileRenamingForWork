@@ -1,0 +1,8 @@
+# Allow-list: only these files are published. Everything else (settings.local.json,
+# PDFs, logs, state, caches, virtual environments) stays on this computer.
+/*
+!/.gitignore
+!/main.py
+!/README.md
+!/requirements.txt
+!/settings.example.json
